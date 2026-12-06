@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files generated at runtime
+*.bak
+deadlines.csv
+interviews.csv
+fig/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
