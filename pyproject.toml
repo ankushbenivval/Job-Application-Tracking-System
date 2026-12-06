@@ -8,11 +8,7 @@ version = "1.0.0"
 description = "Job Application Tracking System (Group 6)"
 readme = "README.md"
 authors = [
-    {name = "Ankush Beniwal", email = "ankush@example.com"},
-    {name = "Aakar Bhardwaj", email = "aakar@example.com"},
-    {name = "Kartik Bhardwaj", email = "kartik@example.com"},
-    {name = "Prince Bhadra", email = "prince@example.com"},
-    {name = "Abhishek Bhardwaj", email = "abhishek@example.com"},
+    {name = "Ankush Beniwal", linkedin = https://www.linkedin.com/in/ankushbenivval },
 ]
 license = {text = "MIT"}
 classifiers = [
